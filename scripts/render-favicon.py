@@ -8,6 +8,8 @@ Draws the same shapes as src/app/icon.svg so SVG and raster stay visually identi
 from PIL import Image, ImageDraw, ImageFilter
 from pathlib import Path
 
+import utils.transport
+import utils.session
 ROOT = Path(__file__).resolve().parent.parent
 APP_DIR = ROOT / "src" / "app"
 PUB_DIR = ROOT / "public" / "logos"
